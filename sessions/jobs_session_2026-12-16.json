@@ -1,0 +1,461 @@
+{
+ "session_date": "2026-12-16",
+ "search_params": {
+  "keywords": [
+   "Senior Data Engineer",
+   "Lead Data Engineer",
+   "Data Engineering Manager",
+   "AI Engineer",
+   "ML Engineer",
+   "Data Architect",
+   "GCP Data Engineer",
+   "Analytics Lead",
+   "AI Solution Architect",
+   "Head of Data",
+   "Head of Analytics",
+   "Head of AI",
+   "Director Analytics",
+   "Director Data",
+   "VP Data",
+   "Chief Data Officer",
+   "Gerente de Datos",
+   "Director de Datos",
+   "Lider de Datos",
+   "Arquitecto de Datos"
+  ],
+  "top_n": 10
+ },
+ "platforms_searched": [
+  "Indeed",
+  "LinkedIn",
+  "Michael Page",
+  "Glassdoor",
+  "Computrabajo",
+  "SmartRecruiters",
+  "BlueSteps",
+  "Acierta Headhunter",
+  "Magneto365",
+  "Más Empleo ANDI",
+  "T-Mapp"
+ ],
+ "platforms_failed": [
+  "LinkedIn",
+  "Michael Page",
+  "Glassdoor",
+  "Computrabajo",
+  "SmartRecruiters",
+  "BlueSteps",
+  "Acierta Headhunter",
+  "Más Empleo ANDI",
+  "T-Mapp",
+  "1l-targeted-ATS"
+ ],
+ "zero_results": [
+  "LinkedIn",
+  "Glassdoor",
+  "SmartRecruiters",
+  "BlueSteps",
+  "Acierta Headhunter",
+  "Más Empleo ANDI",
+  "T-Mapp"
+ ],
+ "platform_method": {
+  "Indeed": "MCP search_jobs x9 + get_job_details x10 - OK",
+  "LinkedIn": "curl bloqueado (proxy 403); WebSearch site: solo perfiles, sin ofertas",
+  "Michael Page": "curl bloqueado 403; WebSearch parcial (snippets sin Head/Director de datos)",
+  "Glassdoor": "curl bloqueado; sin resultados vía WebSearch",
+  "Computrabajo": "curl bloqueado; WebSearch sin ofertas senior de datos relevantes",
+  "SmartRecruiters": "curl bloqueado; no reintentado",
+  "BlueSteps": "curl bloqueado (membresía); no reintentado",
+  "Acierta Headhunter": "curl 403 / WebFetch ENOTFOUND",
+  "Magneto365": "curl 403 / WebFetch ENOTFOUND; WebSearch (snippets) parcial",
+  "Más Empleo ANDI": "curl bloqueado",
+  "T-Mapp": "curl bloqueado",
+  "1l watchlist": "ATS (Lever/Ashby/Greenhouse) bloqueados por proxy; sin verificación directa; solo vía Indeed"
+ },
+ "all_jobs": [
+  {
+   "platform": "Indeed",
+   "company": "Scotiabank",
+   "role": "Director, Data Engineering (Bogotá)",
+   "url": "https://jobs.scotiabank.com/job/Bogota-Director%2C-Data-Engineering-DC/604798617/",
+   "date_found": "2026-12-16",
+   "description": "Director of Data Engineering, Bogotá. Prior sessions scored 96; CazVid copy indicates validity until Oct 27 2026, probably expired.",
+   "score": 106,
+   "score_breakdown": {
+    "skills_match": 22,
+    "responsibilities_match": 24,
+    "title_match": 15,
+    "seniority_fit": 15,
+    "industry_fit": 10,
+    "location": 5,
+    "strategic_ownership_fit": 15
+   },
+   "tier": "top",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "Solo snippet previo; jobs.scotiabank.com bloqueado. Probablemente expirado (vigencia hasta 27-oct según copia). No reconfirmado esta semana (dominio bloqueado en sandbox); verificar vigencia antes de aplicar. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  },
+  {
+   "platform": "Búsqueda web (agregadores)",
+   "company": "Kala (vía Marathon Talent)",
+   "role": "Head of Data",
+   "url": "https://www.careers-page.com/marathon-talent/job/X95459X3",
+   "date_found": "2026-12-16",
+   "description": "Head of Data in Bogotá reporting to CEO at LATAM fintech for underbanked customers. Seen in prior sessions (score 92).",
+   "score": 106,
+   "score_breakdown": {
+    "skills_match": 22,
+    "responsibilities_match": 24,
+    "title_match": 15,
+    "seniority_fit": 15,
+    "industry_fit": 10,
+    "location": 5,
+    "strategic_ownership_fit": 15
+   },
+   "tier": "top",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "unverified - mirror only (careers-page.com reaparece en WebSearch; no confirmado en ATS ni Indeed/LinkedIn). Reporta al CEO, Bogotá. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar.",
+   "discovered_via": "job-scout"
+  },
+  {
+   "platform": "Búsqueda web (agregadores)",
+   "company": "Plata Card",
+   "role": "Head of Analytics [Colombian market]",
+   "url": "https://wantapply.com/head-of-analytics-at-plata-card",
+   "date_found": "2026-12-16",
+   "description": "Head of Analytics for the Colombian market at Plata Card (fintech), remote Colombia/Mexico, GMT-5/GMT-6. Snippet only; JD not fetched (host blocked).",
+   "score": 92,
+   "score_breakdown": {
+    "skills_match": 15,
+    "responsibilities_match": 18,
+    "title_match": 15,
+    "seniority_fit": 14,
+    "industry_fit": 10,
+    "location": 5,
+    "strategic_ownership_fit": 15
+   },
+   "tier": "top",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "No aparece en el board actual de Greenhouse de Plata según WebSearch (solo analistas); posible cerrado. No reconfirmado esta semana (dominio bloqueado en sandbox); verificar vigencia antes de aplicar. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar.",
+   "discovered_via": "job-scout"
+  },
+  {
+   "platform": "Indeed",
+   "company": "Findasense",
+   "role": "Global Head of Data Intelligence, Analytics and IA",
+   "url": "https://to.indeed.com/aabchg9bpqt4",
+   "date_found": "2026-12-16",
+   "description": "Lidera la unidad global de Inteligencia (Medición, Datos, Martech, Reportería) con equipos de Data Science, Data Engineering y Analytics distribuidos globalmente. Define roadmap, gobierno, data contracts, MLOps/LLMOps, presupuesto, stakeholders C-level. 7+ años liderando equipos de datos/IA en contexto global. Contrato indefinido, híbrido/remoto, inglés avanzado.",
+   "score": 90,
+   "score_breakdown": {
+    "skills_match": 14,
+    "responsibilities_match": 22,
+    "title_match": 15,
+    "seniority_fit": 15,
+    "industry_fit": 4,
+    "location": 5,
+    "strategic_ownership_fit": 15
+   },
+   "tier": "top",
+   "previously_seen": true,
+   "url_broken": false,
+   "notes": "Ojo: agencia de marketing/medición (social listening, Sprinklr, Salesforce MC); inglés avanzado; publicado 13-nov (>14 días), verificar vigencia."
+  },
+  {
+   "platform": "Indeed",
+   "company": "LawnStarter",
+   "role": "Analytics Engineering Manager, Data Platform & Governance",
+   "url": "https://to.indeed.com/aa8tfd2j8cc9",
+   "date_found": "2026-12-16",
+   "description": "Primer responsable dedicado de data governance; dueño del roadmap de datos (producto, marketing, ops, finanzas). Stack Redshift, dbt, Airflow, Segment, Fivetran, Lightdash; calidad/freshness, lineage, data contracts, semantic layer, AI data readiness, seguridad/privacidad. Rol hands-on; empieza solo y luego contrata un Lead Analytics Engineer. 100% remoto. Salario base USD 75k-120k/año. Requiere haber sido responsable de personas, mentalidad AI-native, automation-first.",
+   "score": 86,
+   "score_breakdown": {
+    "skills_match": 16,
+    "responsibilities_match": 18,
+    "title_match": 13,
+    "seniority_fit": 13,
+    "industry_fit": 6,
+    "location": 5,
+    "strategic_ownership_fit": 15
+   },
+   "tier": "top",
+   "previously_seen": false,
+   "url_broken": false,
+   "notes": "Ojo: equipo pequeño (empieza solo), hands-on; Redshift en vez de GCP; empresa US de servicios del hogar. Salario USD 75-120k."
+  },
+  {
+   "platform": "Indeed",
+   "company": "WTW",
+   "role": "Director de Data Strategy e Inteligencia Artificial LATAM - Health & Benefits",
+   "url": "https://to.indeed.com/aazbkpd9dshl",
+   "date_found": "2026-12-16",
+   "description": "Define y acelera la agenda regional de data strategy e IA en LATAM: hoja de ruta, portafolio de casos de uso, business cases, gobierno, Responsible AI, preparación de datos con data owners, adopción y gestión del cambio; lidera equipo regional de Senior Business Analysts, AI Leads y profesionales de datos. 10+ años, 4+ liderando agendas de IA/datos, español e inglés avanzados. Ubicación flexible (Medellín listado). Proceso de 5 etapas.",
+   "score": 84,
+   "score_breakdown": {
+    "skills_match": 8,
+    "responsibilities_match": 17,
+    "title_match": 15,
+    "seniority_fit": 15,
+    "industry_fit": 9,
+    "location": 5,
+    "strategic_ownership_fit": 15
+   },
+   "tier": "top",
+   "previously_seen": false,
+   "url_broken": false,
+   "notes": "Ojo: rol de estrategia/portafolio, poco hands-on (stack no especificado); publicado 8-oct, más de 2 meses: verificar vigencia. Ubicación listada Medellín/flexible LATAM."
+  },
+  {
+   "platform": "Indeed",
+   "company": "Zimmer Biomet",
+   "role": "Artificial Intelligence Lead Engineer",
+   "url": "https://to.indeed.com/aa6hlrp6tksv",
+   "date_found": "2026-12-16",
+   "description": "Technical lead de un equipo que entrega soluciones AI/ML en producción: aplicaciones LLM/agénticas (RAG, tool calling, MCP, LangGraph), servicios Python/FastAPI, Docker/Kubernetes, IaC, CI/CD, monitoreo de costo/latencia/drift, entorno regulado (PHI/PII). Mentoría de ingenieros, planeación con product owners. Preferido: 6+ años, experiencia como tech lead; Snowflake/SQL listado como diferenciador; nube AWS/Azure/GCP. Bogotá, publicado 3-dic-2026.",
+   "score": 77,
+   "score_breakdown": {
+    "skills_match": 22,
+    "responsibilities_match": 20,
+    "title_match": 12,
+    "seniority_fit": 13,
+    "industry_fit": 5,
+    "location": 5,
+    "strategic_ownership_fit": 0
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": false,
+   "notes": "Tech lead de equipo de entrega (no rol estratégico). Snowflake aparece solo como diferenciador, no requerido. Industria med-tech regulada. Sin salario publicado. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  },
+  {
+   "platform": "Indeed",
+   "company": "goop x trolley.ai",
+   "role": "Director, AI, Agents & Data Intelligence",
+   "url": "https://to.indeed.com/aapfwz6pgbks",
+   "date_found": "2026-12-16",
+   "description": "Owns AI, agents and data intelligence across goop/Trolley AI; builds custom LLM agents (MCP), one trusted view of the business, partners with Co-CEOs, guides small data team. Independent contractor via Deel, USD 6,000-7,500/month, 6h overlap with Pacific time. 8-10+ yrs, 2-3+ yrs leading; SQL, Python, BigQuery/Snowflake, Shopify/NetSuite. Posted Nov 3, 2026.",
+   "score": 77,
+   "score_breakdown": {
+    "skills_match": 18,
+    "responsibilities_match": 20,
+    "title_match": 15,
+    "seniority_fit": 14,
+    "industry_fit": 5,
+    "location": 5,
+    "strategic_ownership_fit": 0
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": false,
+   "notes": "Reaparece en Indeed (3-nov), remoto. Verificar vigencia. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  },
+  {
+   "platform": "1l-watchlist",
+   "company": "Félix Pago",
+   "role": "Data Engineering, Manager",
+   "url": "https://jobs.generalcatalyst.com/companies/felix-2-5bbe8bb6-3263-4a82-af9b-85191483f0b9/jobs/100074233-data-engineering-manager",
+   "date_found": "2026-12-16",
+   "description": "Snippet: Data Engineering Manager (Data Science), Bogotá, publicado 27-oct-2026 según WebSearch; fintech de remesas/producto financiero para latinos en EE.UU.",
+   "score": 76,
+   "score_breakdown": {
+    "skills_match": 12,
+    "responsibilities_match": 16,
+    "title_match": 15,
+    "seniority_fit": 13,
+    "industry_fit": 10,
+    "location": 5,
+    "strategic_ownership_fit": 5
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "unverified - mirror only (portafolio General Catalyst; ATS propio bloqueado). | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar.",
+   "discovered_via": "job-scout"
+  },
+  {
+   "platform": "Indeed",
+   "company": "Conexión y Servicio S.A.S (fintech)",
+   "role": "Director(a) de Tecnología (CTO) - AWS & Google Cloud",
+   "url": "https://to.indeed.com/aacvptbjcwbm",
+   "date_found": "2026-12-16",
+   "description": "CTO de plataforma fintech en AWS y Google Cloud: estrategia y arquitectura tecnológica, infraestructura cloud, DevSecOps/CI-CD/IaC, ciberseguridad, FinOps, proveedores, presupuesto; define estrategia de datos, analítica y gobierno. Dirige equipos de desarrollo, infraestructura, DevOps y QA. 10+ años, 5+ liderando ingeniería; presencial/híbrido Bogotá.",
+   "score": 71,
+   "score_breakdown": {
+    "skills_match": 14,
+    "responsibilities_match": 15,
+    "title_match": 12,
+    "seniority_fit": 15,
+    "industry_fit": 10,
+    "location": 5,
+    "strategic_ownership_fit": 0
+   },
+   "tier": "tracker_only",
+   "previously_seen": false,
+   "url_broken": false,
+   "notes": "Ojo: CTO generalista (infra/seguridad/software), datos es solo un componente; presencial; publicado 26-oct, verificar vigencia."
+  },
+  {
+   "platform": "Indeed",
+   "company": "Gallagher",
+   "role": "Lead Data Solutions & AI Engineer",
+   "url": "https://to.indeed.com/aa2bj9s2x86p",
+   "date_found": "2026-12-16",
+   "description": "Líder técnico hands-on de plataformas de datos y soluciones AI/ML: Azure Data Factory, Databricks, Synapse, Azure SQL/SQL Server, LLMs, OpenAI, LangChain, LlamaIndex, vector DBs. 10+ años (7+ ecosistema Microsoft), 2+ AI/ML, inglés avanzado.",
+   "score": 70,
+   "score_breakdown": {
+    "skills_match": 14,
+    "responsibilities_match": 16,
+    "title_match": 13,
+    "seniority_fit": 14,
+    "industry_fit": 8,
+    "location": 5,
+    "strategic_ownership_fit": 0
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": false,
+   "notes": "Ojo: Azure Data Factory REQUERIDO (gap) y stack Microsoft/SQL Server; publicado 8-oct."
+  },
+  {
+   "platform": "Magneto365",
+   "company": "Colfondos",
+   "role": "Director de Arquitectura de Datos y Automatización",
+   "url": "https://www.magneto365.com/co/empleos/director-de-arquitectura-de-datos-y-automatizacion-bogota-974657",
+   "date_found": "2026-12-16",
+   "description": "Snippet de búsqueda: Director de Arquitectura de Datos y Automatización en Bogotá, mínimo 5 años liderando estrategia de datos, analítica avanzada, automatización, RPA o IA. JD completo no obtenido.",
+   "score": 70,
+   "score_breakdown": {
+    "skills_match": 10,
+    "responsibilities_match": 15,
+    "title_match": 15,
+    "seniority_fit": 12,
+    "industry_fit": 8,
+    "location": 5,
+    "strategic_ownership_fit": 5
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "Solo snippet; ID bajo (974657) sugiere publicación antigua, posiblemente cerrada. Énfasis en RPA/automatización. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  },
+  {
+   "platform": "Indeed",
+   "company": "Scotiabank (ScotiaGBS)",
+   "role": "Manager, Business Intelligence & Projects (AML)",
+   "url": "https://to.indeed.com/aajv2fjyyhcl",
+   "date_found": "2026-12-16",
+   "description": "Lead BI team for AML Operations in Bogotá: Power BI dashboards, Python/SQL, forecasting/ML, process automation. 3+ yrs financial BI, 2+ yrs leading analytics teams, bilingual. Hybrid. Posted Oct 29 2026.",
+   "score": 70,
+   "score_breakdown": {
+    "skills_match": 17,
+    "responsibilities_match": 15,
+    "title_match": 12,
+    "seniority_fit": 11,
+    "industry_fit": 10,
+    "location": 5,
+    "strategic_ownership_fit": 0
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": false,
+   "notes": "Reaparece en Indeed como Scotiabank Manager, BI & Projects (29-oct). Rol BI/AML, foco menos técnico. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  },
+  {
+   "platform": "Magneto365",
+   "company": "SURA Corporativo",
+   "role": "Líder Plataforma de Datos",
+   "url": "https://www.magneto365.com/co/empleos/212125-lider-plataforma-de-datos-1089299",
+   "date_found": "2026-12-16",
+   "description": "Snippet de búsqueda: Líder de Plataforma de Datos en SURA Corporativo, cualquier ciudad de Colombia con opción híbrida en Medellín. No se pudo obtener el JD completo (magneto365.com bloqueado).",
+   "score": 69,
+   "score_breakdown": {
+    "skills_match": 14,
+    "responsibilities_match": 16,
+    "title_match": 13,
+    "seniority_fit": 12,
+    "industry_fit": 10,
+    "location": 4,
+    "strategic_ownership_fit": 0
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "Solo snippet WebSearch; fecha y vigencia sin confirmar; JD no obtenido. Industria seguros (fit alto). | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  },
+  {
+   "platform": "Magneto365",
+   "company": "Confidencial (vía Magneto365)",
+   "role": "Director de Datos y Analítica",
+   "url": "https://www.magneto365.com/co/empleos/director-de-datos-y-analitica-1110868",
+   "date_found": "2026-12-16",
+   "description": "Snippet: Director de Datos y Analítica, Barranquilla, publicado 22-oct-2026, confidencial, 5 años de experiencia requeridos.",
+   "score": 66,
+   "score_breakdown": {
+    "skills_match": 12,
+    "responsibilities_match": 16,
+    "title_match": 15,
+    "seniority_fit": 13,
+    "industry_fit": 5,
+    "location": 0,
+    "strategic_ownership_fit": 5
+   },
+   "tier": "tracker_only",
+   "previously_seen": true,
+   "url_broken": true,
+   "notes": "Barranquilla (reubicación fuera de Bogotá); solo snippet; no reconfirmado. | No reverificado esta corrida (dominio bloqueado en sandbox); datos de sesión previa. Verificar vigencia antes de aplicar."
+  }
+ ],
+ "discarded_jobs": [
+  {
+   "company": "Visa",
+   "role": "Senior Manager - Analytics Consulting (Head of Analytics Consulting LAC)",
+   "url": "https://to.indeed.com/aakrlcmzw7wx",
+   "score": 64
+  },
+  {
+   "company": "adidas",
+   "role": "Data & AI Manager (Data & AI Lead, GBS Automation & AI Engineering)",
+   "url": "https://to.indeed.com/aagf7k7nvywy",
+   "score": 64
+  },
+  {
+   "company": "WAI",
+   "role": "Director, Enterprise AI Automation & Transformation",
+   "url": "https://to.indeed.com/aas2f7mdxj4v",
+   "score": 61
+  },
+  {
+   "company": "EPAM Systems",
+   "role": "Lead Data Engineer (Azure Data Factory support)",
+   "url": "https://to.indeed.com/aasbvggchcyn",
+   "score": 37
+  },
+  {
+   "company": "MSD",
+   "role": "Data Architect Specialist (clinical data)",
+   "url": "https://to.indeed.com/aapgw6gsxgsb",
+   "score": 40
+  },
+  {
+   "company": "Scotiabank",
+   "role": "Senior Manager, Supplier Insights & Analytics",
+   "url": "https://to.indeed.com/aakmdpyfqch6",
+   "score": 50
+  },
+  {
+   "company": "Deloitte",
+   "role": "Gerente Artificial Intelligence and Data",
+   "url": "https://to.indeed.com/aan4hxss8hm6",
+   "score": 55
+  },
+  {
+   "company": "Coca-Cola FEMSA",
+   "role": "Gerente Inteligencia Mercados",
+   "url": "https://to.indeed.com/aagcrwzwh6dm",
+   "score": 40
+  }
+ ]
+}
