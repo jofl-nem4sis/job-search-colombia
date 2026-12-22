@@ -1,13 +1,15 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-22",
   "sources_failed": [
-    "bloomberglinea.com (site: filter ineffective — proxy results only)",
-    "contxto.com (site: filter ineffective — limited Colombia 2026 coverage)",
-    "latamlist.com (site: filter returned tag index only — limited Dec 2026 coverage)",
-    "iupana.com (site: filter ineffective — limited Colombia 2026 coverage)",
-    "jobs.generalcatalyst.com (ENOTFOUND — network-blocked in cloud session)",
-    "boards-api.greenhouse.io (ENOTFOUND — network-blocked in cloud session)",
-    "jobgether.com (ENOTFOUND — network-blocked in cloud session)"
+    "bloomberglinea.com (site: filter ineffective — only direct article hits)",
+    "contxto.com (site: filter ineffective — no 2026 coverage)",
+    "latamlist.com (no Dec 2026 coverage)",
+    "iupana.com (not covered by searches)",
+    "forbes.co (no 2026 fintech results)",
+    "techcrunch.com (no 2026 Colombia results)",
+    "fitnext.app.loxo.co / remotive.com (ENOTFOUND — network-blocked; JD from snippets only)",
+    "LinkedIn jobs hiring-velocity checks (not run; site:linkedin.com/jobs not productive)",
+    "mcp Indeed search_jobs (not used this run)"
   ],
   "companies": [
     {
@@ -821,6 +823,48 @@
       "fit_reason": "API-first financial infrastructure platform processing $2.1B payments across 128 countries, now building Colombia operations with a Country Manager hire; ex-Palantir founding team signals data-engineering-first culture; as Colombia operations scale, a data engineering leadership hire will be needed to support transaction analytics and infrastructure growth — Javier's GCP/Python/pipeline expertise and financial-sector background fits the platform's data needs.",
       "job_status": "objetivo_proactivo",
       "matched_job_url": null
+    },
+    {
+      "name": "rappipay",
+      "sector": "fintech",
+      "signal": "expansion_colombia",
+      "signal_detail": "RappiPay (Rappi's fintech arm) lending in Colombia with stated 2027 goal (Bloomberg Línea); Rappi Bogotá data engineering roles seen but none RappiPay-specific or senior; method: combined snippets",
+      "source_url": "https://www.bloomberglinea.com/latinoamerica/colombia/cuanto-esta-prestando-rappipay-en-colombia-y-cual-es-su-meta-para-2027/",
+      "funding_stage": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "nueva",
+      "fit_reason": "Scaling consumer credit unit inside a large Bogotá tech org; credit-risk data/AI platform leadership aligns with Javier's financial-sector and ML background.",
+      "job_status": "objetivo_proactivo",
+      "matched_job_url": null
+    },
+    {
+      "name": "fitnext",
+      "sector": "fintech",
+      "signal": "hiring_velocity",
+      "signal_detail": "Series A fintech (self-described in posting) hiring fully-remote LATAM Data Integration Engineer ($4-5K/month); JD via search snippet only (loxo host blocked)",
+      "source_url": "https://fitnext.app.loxo.co/job/NDI0NzQtOXNiancybGIzcTVvcXJiMw==",
+      "funding_stage": "serie_a",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "nueva",
+      "fit_reason": "Early-stage decision-intelligence platform for wealth managers; could need a data lead as it scales, but current role is mid-level IC.",
+      "job_status": "con_vacante",
+      "matched_job_url": "https://fitnext.app.loxo.co/job/NDI0NzQtOXNiancybGIzcTVvcXJiMw=="
+    },
+    {
+      "name": "kiwi financial",
+      "sector": "fintech",
+      "signal": "hiring_velocity",
+      "signal_detail": "Remote Data Engineer open to LATAM incl. Colombia (Remotive listing; date unclear); JD not fetched (remotive blocked)",
+      "source_url": "https://remotive.com/remote/jobs/data/data-engineer-6063148",
+      "funding_stage": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "nueva",
+      "fit_reason": "Remote-first fintech with LATAM data hiring; seniority of role unclear, possible entry point to a lead path.",
+      "job_status": "con_vacante",
+      "matched_job_url": "https://remotive.com/remote/jobs/data/data-engineer-6063148"
     }
   ]
 }
